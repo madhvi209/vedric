@@ -21,7 +21,7 @@ const Header = () => {
     >
       <div className="w-full max-w-[1200px] flex items-center justify-between px-6 md:px-10 mx-auto" style={{height: "104px"}}>
         {/* 1. Logo Left - Sized to match the image proportions */}
-        <div className="flex-shrink-0 flex items-center h-full bg-zinc-500 rounded-lg px-2">
+        <div className="flex-shrink-0 flex items-center h-full bg-gray-500 rounded-lg px-2">
           <Image
             src="/images/logo.png"
             alt="Vedric Logo"
