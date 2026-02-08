@@ -14,7 +14,7 @@ const Header = () => {
 
   return (
     <nav
-      className="sticky top-0 z-50 w-full bg-white flex items-center justify-center h-[95px]"
+      className="sticky top-0 z-50 w-full bg-[#E2E4E6] flex items-center justify-center h-[95px]"
       style={{
         boxShadow: '0 6px 24px 2px rgba(0,0,0,0.07)'
       }}
